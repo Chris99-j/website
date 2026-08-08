@@ -1,0 +1,384 @@
+/* =====================================================
+   GLASS.CSS
+   Liquid Glass / Spatial UI
+===================================================== */
+
+
+/* =====================================================
+   GLASS NAVBAR
+===================================================== */
+
+.navbar{
+
+    margin-top:20px;
+
+    padding:0 35px;
+
+    border-radius:999px;
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,.30),
+        inset 0 1px 0 rgba(255,255,255,.15);
+
+}
+
+
+/* =====================================================
+   HERO PROFILE CARD
+===================================================== */
+
+.hero-profile{
+
+    position:relative;
+
+    padding:10px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.40),
+        inset 0 1px 0 rgba(255,255,255,.12);
+
+}
+
+.hero-profile img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+}
+
+
+/* =====================================================
+   GLASS BUTTON
+===================================================== */
+
+.btn{
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-6px);
+
+    background:rgba(255,255,255,.15);
+
+    box-shadow:
+        0 15px 40px rgba(94,234,212,.30);
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+}
+
+
+/* =====================================================
+   GLASS CARDS
+===================================================== */
+
+.glass-card{
+
+    background:rgba(255,255,255,.07);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.30);
+
+}
+
+
+/* =====================================================
+   CONTACT FORM
+===================================================== */
+
+.contact-form input,
+.contact-form textarea{
+
+    background:rgba(255,255,255,.06);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    outline:none;
+
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+
+    color:#b8c0d3;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border-color:#5eead4;
+
+    box-shadow:
+        0 0 20px rgba(94,234,212,.25);
+
+}
+
+
+/* =====================================================
+   SECTION PANELS
+===================================================== */
+
+#about .container,
+#skills .container,
+#projects .container,
+#experience .container,
+#certificates .container,
+#gallery .container,
+#contact .container{
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(16px);
+
+}
+
+
+/* =====================================================
+   HERO TAG
+===================================================== */
+
+.hero-tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 20px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.10);
+
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo{
+
+    text-shadow:
+        0 0 20px rgba(94,234,212,.6);
+
+}
+
+
+/* =====================================================
+   MENU LINKS
+===================================================== */
+
+.nav-menu a{
+
+    padding:8px 14px;
+
+    border-radius:10px;
+
+}
+
+.nav-menu a:hover{
+
+    background:rgba(255,255,255,.08);
+
+}
+
+
+/* =====================================================
+   PROJECT CARD
+===================================================== */
+
+.project-card{
+
+    background:rgba(255,255,255,.06);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(20px);
+
+    transition:.35s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.40);
+
+}
+
+
+/* =====================================================
+   SKILL CARD
+===================================================== */
+
+.skill-card{
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+
+}
+
+.skill-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.05);
+
+}
+
+.nav-menu.active{
+
+    display:flex;
+
+    flex-direction:column;
+
+    position:absolute;
+
+    top:100px;
+
+    left:20px;
+
+    right:20px;
+
+    padding:25px;
+
+    gap:20px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+
+}
+.nav-menu a.active{
+
+    color:var(--primary);
+
+}
+/* =====================================================
+   NAVBAR SCROLLED
+===================================================== */
+
+.navbar-scrolled{
+
+    background:rgba(8, 17, 32, .75);
+
+    backdrop-filter:blur(28px);
+
+    -webkit-backdrop-filter:blur(28px);
+
+    box-shadow:
+
+        0 12px 35px rgba(0,0,0,.45),
+
+        inset 0 1px 0 rgba(255,255,255,.08);
+
+}
+/* ===================================
+   GLASS PROJECT TABS
+=================================== */
+
+.tab{
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+
+        inset 0 1px 0 rgba(255,255,255,.15),
+
+        0 8px 25px rgba(0,0,0,.18);
+
+}

@@ -1,0 +1,457 @@
+/* =====================================================
+   ANIMATIONS.CSS
+   Smooth • Premium • Spatial UI
+===================================================== */
+
+
+/* =====================================================
+   KEYFRAMES
+===================================================== */
+
+@keyframes float {
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+@keyframes blob {
+
+    0%{
+        transform:translate(0,0) scale(1);
+    }
+
+    25%{
+        transform:translate(60px,-40px) scale(1.1);
+    }
+
+    50%{
+        transform:translate(-40px,40px) scale(.9);
+    }
+
+    75%{
+        transform:translate(30px,20px) scale(1.05);
+    }
+
+    100%{
+        transform:translate(0,0) scale(1);
+    }
+
+}
+
+@keyframes glow {
+
+    0%{
+        box-shadow:0 0 0 rgba(94,234,212,.20);
+    }
+
+    50%{
+        box-shadow:
+            0 0 40px rgba(94,234,212,.40),
+            0 0 80px rgba(96,165,250,.20);
+    }
+
+    100%{
+        box-shadow:0 0 0 rgba(94,234,212,.20);
+    }
+
+}
+
+@keyframes fadeUp {
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeLeft {
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight {
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes pulse {
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes rotateSlow {
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes shine {
+
+    from{
+
+        transform:translateX(-150%) skewX(-20deg);
+
+    }
+
+    to{
+
+        transform:translateX(250%) skewX(-20deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   BACKGROUND BLOBS
+===================================================== */
+
+.blob{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    opacity:.35;
+
+    animation:blob 20s infinite ease-in-out;
+
+}
+
+.blob-1{
+
+    width:350px;
+    height:350px;
+
+    background:#5eead4;
+
+    top:10%;
+    left:5%;
+
+}
+
+.blob-2{
+
+    width:420px;
+    height:420px;
+
+    background:#8b5cf6;
+
+    top:55%;
+    right:8%;
+
+    animation-delay:5s;
+
+}
+
+.blob-3{
+
+    width:300px;
+    height:300px;
+
+    background:#60a5fa;
+
+    bottom:5%;
+    left:35%;
+
+    animation-delay:10s;
+
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero-profile{
+
+    animation:
+        float 6s ease-in-out infinite,
+        glow 5s infinite;
+
+}
+
+.hero-content{
+
+    animation:fadeRight 1s ease;
+
+}
+
+
+/* =====================================================
+   TITLES
+===================================================== */
+
+.section-title{
+
+    animation:fadeUp 1s ease;
+
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:60%;
+
+    height:100%;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            transparent,
+
+            rgba(255,255,255,.45),
+
+            transparent
+
+        );
+
+}
+
+.btn:hover::before{
+
+    animation:shine .8s;
+
+}
+
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.glass-card,
+.skill-card,
+.project-card{
+
+    transition:
+        transform .35s,
+        box-shadow .35s;
+
+}
+
+.glass-card:hover,
+.skill-card:hover,
+.project-card:hover{
+
+    transform:
+        translateY(-10px);
+
+}
+
+
+/* =====================================================
+   LINKS
+===================================================== */
+
+.nav-menu a{
+
+    transition:.3s;
+
+}
+
+.nav-menu a:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px) scale(.98);
+
+    transition:
+
+        opacity .8s ease,
+
+        transform .8s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0) scale(1);
+
+}
+
+
+/* =====================================================
+   CURSOR
+===================================================== */
+/* =====================================================
+   CURSOR BLINK
+===================================================== */
+
+@keyframes blink{
+
+    0%,
+    50%{
+
+        opacity:1;
+
+    }
+
+    51%,
+    100%{
+
+        opacity:0;
+
+    }
+
+}
+.cursor{
+
+    transition:
+        transform .15s linear;
+
+}
+
+
+/* =====================================================
+   PARTICLE CANVAS
+===================================================== */
+
+#particles{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+}
+/* ===================================
+   PROJECT TAB ANIMATION
+=================================== */
+
+.tab{
+
+    transition:
+
+        transform .35s,
+
+        background .35s,
+
+        box-shadow .35s;
+
+}
+
+.tab.active{
+
+    transform:translateY(-4px);
+
+}

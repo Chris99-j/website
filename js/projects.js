@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             title:"Software Testing Life Cycle (STLC)",
 
-            description:"Test Case Writing and Defect/Bug Finding Sample",
+            description:"step-by-step process QA/Testers follow to test software and make sure it meets the requirements and is ready for release",
   tools: " Google Sheets",
              link: "https://docs.google.com/spreadsheets/d/1lo6z3ctEHEbEiRipl_25t2Rv77RShxVBL6loMwPh2SA/edit?usp=sharing"
 

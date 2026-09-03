@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
          {
 
-            title:"Software Testing Life Cycle",
+            title:"Software Testing Life Cycle (STLC)",
 
             description:"Test Case Writing and Defect/Bug Finding Sample",
   tools: " Google Sheets",

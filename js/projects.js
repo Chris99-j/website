@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
          {
 
-            title:"Test Writing and Bug Finding",
+            title:"Software Testing Life Cycle",
 
             description:"Test Case Writing and Defect/Bug Finding Sample",
   tools: " Google Sheets",
@@ -52,7 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
          {
 
-            title:"Test Writing and Bug Finding (2)",
+            title:"Test Writing and Bug Finding",
 
             description:"Test Case Writing and Defect/Bug Finding Sample",
   tools: " Google Sheets",
